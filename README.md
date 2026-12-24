@@ -8,3 +8,7 @@ Replaces Yazi's `create` (`a`): copies a template from
 (e.g. `.xopp`), otherwise creates an empty file/folder.
 
 Install: `ya pkg add Teynz/smart-create`
+
+## License
+
+[MIT](LICENSE)
